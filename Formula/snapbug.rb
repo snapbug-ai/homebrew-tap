@@ -1,14 +1,14 @@
 class Snapbug < Formula
   desc "Debug & inspect mobile apps from Chrome — CLI daemon with bundled JRE"
   homepage "https://snapbug.ai"
-  version "1.0.10"
+  version "1.0.13"
   license "Proprietary"
 
   # Apple Silicon only: Intel builds stopped after 1.0.2 (see release.yml).
   depends_on arch: :arm64
 
   url "https://github.com/snapbug-ai/releases/releases/download/cli-v#{version}/snapbug-macos-arm64.tar.gz"
-  sha256 "1d6b75165ba86fb7ea392e09df50e0067b8ff3a60d0885a7ca1de2f06829388b"
+  sha256 "76ab7eba5a87ebd68196340e051eb646da7b4a04dc80358b2453824d494f7fef"
 
   # This formula supersedes snapbug-cli, which owned the same symlink. Without this,
   # anyone who installed the old name gets a successful install whose `snapbug`
